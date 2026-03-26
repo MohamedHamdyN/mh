@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Detail – Mohamed Hamdy</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">M<span>.</span>Hamdy</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+      </div>
+      <button class="btn-icon" id="themeToggle">🌙</button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="nav-drawer" id="navDrawer">
+    <div class="nav-drawer-backdrop"></div>
+    <div class="nav-drawer-panel">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container">
+      <a href="projects.html" class="back-link" id="backLink">← Back to Projects</a>
+      <h1 id="detailTitle">Project Title</h1>
+      <div class="project-meta-row" id="detailMeta"></div>
+    </div>
+  </div>
+
+  <!-- PROJECT CONTENT -->
+  <section class="project-detail-content">
+    <div class="container">
+      <!-- HERO IMAGE PLACEHOLDER -->
+      <div style="width:100%;height:260px;background:linear-gradient(135deg,var(--bg-card) 0%,rgba(41,171,226,0.15) 100%);border-radius:var(--radius-lg);margin-bottom:3rem;display:flex;align-items:center;justify-content:center;border:1px solid var(--border-subtle);font-size:4rem;opacity:0.7" id="detailHeroImg">📊</div>
+
+      <div class="detail-grid">
+        <div id="detailBody">
+          <!-- rendered by JS -->
+        </div>
+        <div id="detailSidebar">
+          <!-- rendered by JS -->
+        </div>
+      </div>
+
+      <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border-subtle);display:flex;gap:1rem;flex-wrap:wrap">
+        <a href="projects.html" class="btn btn-outline">← Back to Projects</a>
+        <a href="index.html#contact" class="btn btn-primary">Discuss This Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p>Mohamed <span>Hamdy</span></p>
+        <small>Accountant | Data Analysis | Financial Reporting</small>
+      </div>
+      <div class="footer-tools">
+        <span class="tool-tag">Excel</span>
+        <span class="tool-tag">SQL</span>
+        <span class="tool-tag">Power BI</span>
+      </div>
+      <div class="footer-copy">
+        <p>© 2025 Mohamed Hamdy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

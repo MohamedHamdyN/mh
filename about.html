@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About – Mohamed Hamdy</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">M<span>.</span>Hamdy</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+      </div>
+      <button class="btn-icon" id="themeToggle">🌙</button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="nav-drawer" id="navDrawer">
+    <div class="nav-drawer-backdrop"></div>
+    <div class="nav-drawer-panel">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container">
+      <a href="index.html" class="back-link">← Back to Home</a>
+      <p class="section-tag">About Me</p>
+      <h1 class="section-title">My <span>Story</span></h1>
+    </div>
+  </div>
+
+  <!-- ABOUT CONTENT -->
+  <section style="padding:60px 5% 100px">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 320px;gap:4rem;align-items:start" class="about-detail-grid">
+
+        <div class="about-page-content" style="padding:0;max-width:100%">
+
+          <div class="about-page-section fade-up">
+            <h2>Who I Am</h2>
+            <p id="aboutFullText">I am an accounting graduate with a strong interest in financial reporting and data analysis. I enjoy working with numbers, analyzing financial data, and transforming complex information into clear insights that support business decisions. I am continuously improving my skills in accounting, SQL, and business intelligence tools to become a well-rounded professional.</p>
+          </div>
+
+          <div class="about-page-section fade-up">
+            <h2>What I Do Well</h2>
+            <p>Financial reporting and analysis using IFRS-aligned frameworks, building Excel models and SQL queries, and creating Power BI dashboards that communicate financial performance clearly to stakeholders.</p>
+          </div>
+
+          <div class="about-page-section fade-up">
+            <h2>What I'm Learning Now</h2>
+            <div class="hero-skills" style="margin-top:0.5rem">
+              <span class="skill-pill">Advanced SQL</span>
+              <span class="skill-pill">Financial Analysis Techniques</span>
+              <span class="skill-pill">Practical IFRS Applications</span>
+              <span class="skill-pill">Power BI Advanced</span>
+            </div>
+          </div>
+
+          <div class="about-page-section fade-up">
+            <h2>What I'm Looking For</h2>
+            <p style="margin-bottom:1rem">I'm actively seeking opportunities where I can contribute and grow:</p>
+            <div class="target-roles" id="targetRoles">
+              <span class="role-badge">Junior Accountant</span>
+              <span class="role-badge">Accounting Intern</span>
+              <span class="role-badge">Entry-Level Data Analyst</span>
+            </div>
+          </div>
+
+          <div class="fade-up" style="margin-top:2.5rem;display:flex;gap:1rem;flex-wrap:wrap">
+            <a href="projects.html" class="btn btn-primary">View My Projects</a>
+            <a href="https://drive.google.com/file/d/18GP_gCewc2svFC0-F62o_Nm0VwtlcK0k/view" target="_blank" class="btn btn-outline">Download CV</a>
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <div>
+          <div class="detail-sidebar-card fade-up" style="margin-bottom:1.5rem">
+            <h3>Quick Info</h3>
+            <div style="display:flex;flex-direction:column;gap:0.75rem;margin-top:0.5rem">
+              <div style="display:flex;gap:0.75rem;align-items:center">
+                <span style="font-size:1.1rem">📍</span>
+                <span style="font-size:0.85rem;color:var(--text-muted)">Egypt – Open to Remote</span>
+              </div>
+              <div style="display:flex;gap:0.75rem;align-items:center">
+                <span style="font-size:1.1rem">🎓</span>
+                <span style="font-size:0.85rem;color:var(--text-muted)">Accounting Graduate</span>
+              </div>
+              <div style="display:flex;gap:0.75rem;align-items:center">
+                <span style="font-size:1.1rem">💼</span>
+                <span style="font-size:0.85rem;color:var(--text-muted)">Open to Work</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-sidebar-card fade-up" style="margin-bottom:1.5rem">
+            <h3>Core Skills</h3>
+            <div class="project-tools" style="flex-wrap:wrap;gap:0.5rem;margin-top:0.5rem">
+              <span class="tool-tag">Excel</span>
+              <span class="tool-tag">SQL</span>
+              <span class="tool-tag">Power BI</span>
+              <span class="tool-tag">IFRS</span>
+              <span class="tool-tag">Financial Analysis</span>
+              <span class="tool-tag">Power Query</span>
+            </div>
+          </div>
+
+          <div class="detail-sidebar-card fade-up">
+            <h3>Connect With Me</h3>
+            <div style="display:flex;flex-direction:column;gap:0.6rem;margin-top:0.75rem">
+              <a href="mailto:your_email@example.com" style="font-size:0.85rem;color:var(--primary);text-decoration:none">✉️ your_email@example.com</a>
+              <a href="https://linkedin.com/in/your-profile" target="_blank" style="font-size:0.85rem;color:var(--primary);text-decoration:none">💼 LinkedIn Profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p>Mohamed <span>Hamdy</span></p>
+        <small>Accountant | Data Analysis | Financial Reporting</small>
+      </div>
+      <div class="footer-tools">
+        <span class="tool-tag">Excel</span>
+        <span class="tool-tag">SQL</span>
+        <span class="tool-tag">Power BI</span>
+      </div>
+      <div class="footer-copy">
+        <p>Egypt – Open to Remote Opportunities</p>
+        <p>© 2025 Mohamed Hamdy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <style>
+    @media (max-width: 800px) {
+      .about-detail-grid { grid-template-columns: 1fr !important; }
+    }
+  </style>
+</body>
+</html>

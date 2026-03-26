@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Hamdy | Accountant & Data Analyst</title>
+  <meta name="description" content="Mohamed Hamdy – Accountant with Data Analysis Skills. Excel, SQL, Power BI, IFRS.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">M<span>.</span>Hamdy</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+      </div>
+      <button class="btn-icon" id="themeToggle" title="Toggle Theme">🌙</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE DRAWER -->
+  <div class="nav-drawer" id="navDrawer">
+    <div class="nav-drawer-backdrop"></div>
+    <div class="nav-drawer-panel">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <div class="dot"></div>
+          <span id="heroBadgeText">Open to Work</span>
+        </div>
+        <h1 class="hero-name" id="heroName">Mohamed Hamdy</h1>
+        <p class="hero-role" id="heroRole">Accountant with Data Analysis Skills</p>
+        <p class="hero-desc" id="heroDesc">I help businesses understand their financial data and make better decisions through accounting analysis, structured reporting, and data-driven insights.</p>
+        <div class="hero-skills">
+          <span class="skill-pill">Financial Accounting & IFRS</span>
+          <span class="skill-pill">Excel Advanced</span>
+          <span class="skill-pill">SQL</span>
+          <span class="skill-pill">Power BI</span>
+        </div>
+        <div class="hero-cta">
+          <a href="projects.html" class="btn btn-primary" id="ctaProjects">View My Projects</a>
+          <a href="https://drive.google.com/file/d/18GP_gCewc2svFC0-F62o_Nm0VwtlcK0k/view" target="_blank" class="btn btn-outline" id="ctaCV">Download CV</a>
+        </div>
+        <p style="font-size:0.78rem;color:var(--text-dim);margin-top:1.25rem;" id="heroLocation">Egypt – Open to Remote Opportunities</p>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-ring2"></div>
+        <div class="hero-image-ring"></div>
+        <div class="hero-img-container">
+          <div class="hero-img-placeholder">MH</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">About Me</p>
+        <h2 class="section-title">Who I <span>Am</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text fade-up">
+          <p id="aboutShort">I am a final-year accounting student with a strong interest in financial analysis and data-driven decision making.</p>
+          <p style="color:var(--text-muted);font-size:0.9rem;margin-top:1rem;" id="currentlyLabel">Currently improving my skills in:</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.75rem;margin-bottom:1.5rem">
+            <span class="skill-pill">Financial Analysis</span>
+            <span class="skill-pill">Advanced SQL</span>
+            <span class="skill-pill">Power BI</span>
+            <span class="skill-pill">IFRS Applications</span>
+          </div>
+          <a href="about.html" class="btn btn-outline">Read Full Story →</a>
+        </div>
+        <div class="about-highlights" id="aboutHighlights">
+          <!-- rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">What I Know</p>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+      </div>
+      <div class="skills-grid" id="skillsContainer">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem">
+        <div>
+          <p class="section-tag">Work</p>
+          <h2 class="section-title">Featured <span>Projects</span></h2>
+        </div>
+        <a href="projects.html" class="btn btn-outline btn-sm">View All →</a>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Career</p>
+        <h2 class="section-title">My <span>Experience</span></h2>
+      </div>
+      <div class="timeline" id="experienceTimeline">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS/TOOLS TICKER -->
+  <section id="clients">
+    <div class="container">
+      <p class="section-tag" style="margin-bottom:1.5rem">Tools I Work With</p>
+      <div class="clients-track-wrapper">
+        <div class="clients-track">
+          <span class="client-logo">Microsoft Excel</span>
+          <span class="client-logo">Power BI</span>
+          <span class="client-logo">SQL Server</span>
+          <span class="client-logo">Google Sheets</span>
+          <span class="client-logo">Power Query</span>
+          <span class="client-logo">IFRS Standards</span>
+          <span class="client-logo">Financial Analysis</span>
+          <span class="client-logo">Data Cleaning</span>
+          <span class="client-logo">KPI Dashboards</span>
+          <span class="client-logo">Git</span>
+          <!-- duplicate for loop -->
+          <span class="client-logo">Microsoft Excel</span>
+          <span class="client-logo">Power BI</span>
+          <span class="client-logo">SQL Server</span>
+          <span class="client-logo">Google Sheets</span>
+          <span class="client-logo">Power Query</span>
+          <span class="client-logo">IFRS Standards</span>
+          <span class="client-logo">Financial Analysis</span>
+          <span class="client-logo">Data Cleaning</span>
+          <span class="client-logo">KPI Dashboards</span>
+          <span class="client-logo">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Get In Touch</p>
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p id="contactIntro">I am open to internship and junior-level opportunities in accounting and data analysis. Feel free to reach out.</p>
+          <div class="contact-items" id="contactItems">
+            <!-- rendered by JS -->
+          </div>
+          <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap">
+            <a href="mailto:your_email@example.com" class="btn btn-primary">✉️ Contact Me</a>
+            <a href="https://drive.google.com/file/d/18GP_gCewc2svFC0-F62o_Nm0VwtlcK0k/view" target="_blank" class="btn btn-outline">Download CV</a>
+          </div>
+        </div>
+        <div>
+          <form class="contact-form" onsubmit="return false">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Mohamed Ali">
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="name@example.com">
+            </div>
+            <div class="form-group">
+              <label>Your Message</label>
+              <textarea placeholder="Tell me about the opportunity..."></textarea>
+            </div>
+            <button class="btn btn-primary" style="align-self:flex-start" onclick="alert('Message feature coming soon! Please email directly.')">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p>Mohamed <span>Hamdy</span></p>
+        <small>Accountant | Data Analysis | Financial Reporting</small>
+      </div>
+      <div class="footer-tools">
+        <span class="tool-tag">Excel</span>
+        <span class="tool-tag">SQL</span>
+        <span class="tool-tag">Power BI</span>
+      </div>
+      <div class="footer-copy">
+        <p>Egypt – Open to Remote Opportunities</p>
+        <p>© 2025 Mohamed Hamdy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
